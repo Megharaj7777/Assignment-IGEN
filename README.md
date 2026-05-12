@@ -2,36 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Realtime Task & Approval System</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      margin: 40px;
-      background: #f9f9f9;
-      color: #222;
-    }
-    h1, h2, h3 {
-      color: #111;
-    }
-    code, pre {
-      background: #eee;
-      padding: 10px;
-      display: block;
-      border-radius: 6px;
-      overflow-x: auto;
-    }
-    section {
-      background: #fff;
-      padding: 20px;
-      margin-bottom: 20px;
-      border-radius: 10px;
-      box-shadow: 0 0 5px rgba(0,0,0,0.1);
-    }
-    ul {
-      margin-left: 20px;
-    }
-  </style>
+
 </head>
 
 <body>
